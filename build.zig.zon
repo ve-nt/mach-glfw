@@ -13,8 +13,7 @@
     },
     .dependencies = .{
         .glfw = .{
-            .url = "git+https://github.com/der-teufel-programming/glfw.git#206deaa2485703ac700d0f3020a8854282aecdbb",
-            .hash = "glfw-0.0.0-bOgnngiqGQCt5HJK25zx1lf9emPYDNtEuQPYmrTCdOoN",
+            .path = "../glfw",
         },
     },
 }
